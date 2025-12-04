@@ -22,7 +22,6 @@ public class ATM {
 
 	public static void main(String[] args) {
 		Scanner sc= new Scanner(System.in);
-		ATM cash = new ATM();
 		char choice;
 		
 		System.out.println("============================");
